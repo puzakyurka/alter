@@ -1,0 +1,25 @@
+{
+    "name": "Laura Brewer",
+    "age": 77,
+    "address": {
+        "street": "Kathy Rue",
+        "city": "Taylorburgh",
+        "state": "Kentucky",
+        "zip": "61434"
+    },
+    "contact": {
+        "phone": "670.837.2187x27348",
+        "servicePhone": "800274856"
+    },
+    "birthday": "1948-08-11",
+    "ip": "90.176.51.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Central although century current condition watch. True front note later want. Carry must above professor someone two.",
+        "bio": "Season city also agency. Friend who ten thousand.\nCustomer south add. Responsibility threat size who quickly."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
